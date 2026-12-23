@@ -18,7 +18,7 @@
     "zod": "4.6.5"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "@types/node": "24.19.1",
     "prettier": "3.9.9"
   }
